@@ -14,7 +14,7 @@ Conjugate heat transfer comparison of two 150 × 150 × 15 mm copper cold plates
 ### Gyroid TPMS Energy Absorber for Whiplash Mitigation (M.Sc. Thesis)
 AlSi10Mg gyroid TPMS absorber in a seat sliding rail, evaluated under the Euro NCAP rear-impact pulse with explicit crash FEA.
 - Tools: LS-DYNA, nTop, Python (SAE J211 filtering)
-- Report: [masters_thesis_portfolio.pdf](masters_thesis_portfolio.pdf)
+- Report: [masters_thesis_portfolio.pdf](Masters_Thesis_Portfolio.pdf)
 
 ## Skills
 Thermal CFD · Crash and structural FEA · CAD (SolidWorks, Discovery) · DFM · Python · MATLAB
