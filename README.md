@@ -1,4 +1,4 @@
-# Adrian Lim — Engineering Portfolio
+# Jun Heng Lim — Engineering Portfolio
 
 Mechanical engineer (Tsinghua University – RWTH Aachen double degree) focused on thermal CFD, crash FEA, and design for manufacturability.
 
