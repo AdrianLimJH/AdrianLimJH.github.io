@@ -246,6 +246,13 @@
       object-fit: cover;
       display: block;
     }
+    .project-visual.chart {
+      background: #ffffff;
+      padding: 8px;
+    }
+    .project-visual.chart img {
+      object-fit: contain;
+    }
 
     /* Secondary Projects Grid */
     .project-grid {
@@ -416,7 +423,53 @@
         </div>
       </article>
 
-      <!-- Featured Project 2: M.Sc. Thesis (Gyroid TPMS Crash FEA) -->
+<!-- Featured Project 2: 16 kW Direct-to-Chip 1D Network Solver -->
+      <article class="featured-card">
+        <div>
+          <div class="project-meta">
+            <span class="tag tag-highlight">System Modeling · 1D</span>
+            <span class="tag">Python (SciPy)</span>
+            <span class="tag">Liquid Cooling</span>
+            <span class="tag">PG25 @ 35 °C</span>
+            <span class="tag">Grundfos CRN 3-4</span>
+            <span class="tag">Rack Hydraulics</span>
+          </div>
+          <h3>16 kW Direct-to-Chip 1D Hydraulic-Thermal Network Solver</h3>
+          <p>
+            Coupled 1D parallel-branch solver (<code>scipy.optimize.root</code>) scaling the
+            Y-type cold plate CFD correlation into a 16-branch PG25 rack loop (1 kW/branch,
+            35 °C inlet) with datasheet-backed hardware (Grundfos CRN 3-4, Alfa Laval BPHE,
+            Parker UQD04 V2, Pall UY500). Evaluates 20/25/32 mm manifold sizing trade-offs plus
+            filter-fouling and VFD-degradation scenarios against the 1.5 m/s velocity and
+            85 °C thermal limits.
+          </p>
+          <div class="metrics">
+            <div class="metric-box">
+              <div class="metric-val">1.09 m/s</div>
+              <div class="metric-lbl">Manifold Velocity (&lt; 1.5 m/s)</div>
+            </div>
+            <div class="metric-box">
+              <div class="metric-val">4.6%</div>
+              <div class="metric-lbl">Flow Maldistribution (32 mm)</div>
+            </div>
+            <div class="metric-box">
+              <div class="metric-val">+4.9 °C</div>
+              <div class="metric-lbl">Thermal Margin (&lt; 85 °C)</div>
+            </div>
+          </div>
+          <div class="btn-group">
+            <a class="btn btn-primary" href="https://github.com/AdrianLimJH/direct-to-chip-1d-solver" target="_blank" rel="noopener">
+              View Solver &amp; Code (GitHub)
+            </a>
+          </div>
+        </div>
+
+        <div class="project-visual chart">
+          <img src="pump_vs_system_curves.png" alt="Grundfos CRN 3-4 pump curve vs 16-branch manifold system resistance curves" />
+        </div>
+      </article>
+      
+      <!-- Featured Project 3: M.Sc. Thesis (Gyroid TPMS Crash FEA) -->
       <article class="featured-card">
         <div>
           <div class="project-meta">
@@ -459,7 +512,7 @@
         </div>
       </article>
 
-      <!-- Secondary Slots for Future Projects 3 & 4 -->
+      <!-- Secondary Slots for Future Projects 4 & 5 -->
       <div class="project-grid">
         <article class="project-card">
           <div>
